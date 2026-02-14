@@ -1,0 +1,281 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-size: 20px;
+}
+header{
+    background-color: #f0f0f0;
+    width: 100%;
+    position: fixed;/*بيخلي الناف بار ثابت حتي بعد ما تحرك الموقع لفوق وتحت */
+    z-index: 999;/*ده بيخلي ال هيدر مخي علي كلو ميجيش حاجه تغطي عليها*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+}
+.elsikh{
+    text-decoration: none;/*بيشيل الخط الي تحت الكلمه زي  لينك*/
+    color: #316cf4;
+    text-transform: uppercase;
+    font-size: 1.8em;
+    font-weight: 700;
+    
+}
+.navigaition a{
+    color: #316cf4;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    padding-left: 30px;
+}
+.navigaition a:hover{
+    color: #601cfc;
+    font-size: 2rem;
+    font-weight:1000 ;
+}
+section{
+    padding-bottom:100px ;
+    padding-left: 10px;
+}
+.main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-color:rgb(11, 2, 36) ;
+    background-size:cover;/*عشان تغطي السكشن كلو */
+    background-position: center;
+    background-attachment: fixed;/*بيخلي الصوره ثابته مع تحركيك الموقع*/
+
+}
+.main h2{
+    color: #f0f0f0;
+    font-size: 1.4em;
+    font-weight: 500;
+}
+.main h2 span{
+    display: inline-block;/*بيخليك تتحكم في المارجين بتاع الحاجه دي*/
+    margin-top: 10px;
+    color: rgb(42, 58, 180);
+    font-size: 3em;
+    font-weight: 600;
+}
+.btn{
+    color: #fff;
+    background-color: #3a6cf4;
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: 600;
+    display: inline-block;
+    padding: 1em 2.1em;
+    letter-spacing: 1px;
+    border-radius: 15px 15px 15px 15px;
+    transition: 1s ease;
+}
+.btn:hover{
+    background-color: #0a49f6;
+    transform: scale(1.1);/*الهوفر بتاع الزرار*/
+}
+.icons{
+    
+    font-size: 1.7em;
+    margin-top: 10px;
+    
+}
+.title{
+    display: flex;
+    justify-content: center;
+    color: #3a6cf4;
+    font-size: 2.2em;
+    font-weight: 800;
+    margin-bottom: 30px;
+
+}
+.content{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;/*عشان  الكروت لو انضافت جنب بعض متصغرش انا اضيف كرت واحد دلوقتي*/
+
+}
+.cordsubscribe{
+    width: 22em;
+    height: 10em;
+    box-shadow: 0 0 25px rgba(1 1 1 / 15%);
+    padding: 30px;
+    margin:auto;
+    border-radius: 20px 20px 20px 20px;
+    transition: .7s ease;
+}
+.totitel{
+    display: flex;
+    justify-content: center;
+    margin-bottom:30px ;
+    color: #316cf4;
+}
+.mysubscribe:hover{
+    transform: scale(1.1)
+}
+.mnasa-courses{
+    background-color: #000016;
+}
+.content2{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap
+}
+.content2{
+    margin-top: 30px;
+}
+.mansa-card{
+    background-color: #fff;
+    border:2px solid #fff ;
+    min-height: 14em;
+    width: 23em;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 20px;
+    transition: .7s ease;
+
+}
+.mansa-card:hover{
+    transform: scale(1.1);
+}
+.card-img img{
+    width: 100%;
+}
+.card-info{
+    padding: 1em;
+
+}
+.term-text{
+    font-size: .8em;
+    color: #000016;
+}
+
+.unite-count{
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin-top: 10px;
+}
+.card-title{
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin: 10px;
+}
+.discover-btn{
+    text-decoration: none;
+    color: #3a6cf4;
+}
+.discover-btn:hover{
+    color: #601cfc;
+}
+.footer{
+    background-color: #000016;
+    color: #fff;
+    padding: 32px;
+    display: flex;
+    justify-content: space-between;
+}
+.footer-title{
+    font-size: 1.3em;
+    font-weight: 600;
+}
+.footer-title span{
+    color: #3a6cf4;
+}
+.icon-whatsapp{
+    margin-bottom:20px ;
+    color: #fff;
+}
+/* --- Media Queries للـ Responsive --- */
+
+@media (max-width: 1024px) {
+    header {
+        padding: 10px 50px; /* تقليل المسافات الجانبية في التابلت */
+    }
+}
+
+@media (max-width: 768px) {
+    /* تصغير حجم الخط العام */
+    body {
+        font-size: 16px;
+    }
+
+    /* تعديل الهيدر */
+    header {
+        padding: 15px 20px;
+        flex-direction: column; /* العناصر تحت بعض */
+        text-align: center;
+        position: relative; /* عشان مياخدش مساحة من الشاشة وهو ثابت */
+    }
+
+    .navigaition {
+        margin-top: 15px;
+    }
+
+    .navigaition a {
+        padding-left: 10px;
+        padding-right: 10px;
+        font-size: 0.9em;
+    }
+
+    /* القسم الرئيسي */
+    .main {
+        justify-content: center;
+        text-align: center;
+        padding: 50px 10px;
+    }
+
+    .main h2 span {
+        font-size: 2em; /* تصغير الكلمة الكبيرة */
+    }
+
+    /* تعديل الكروت */
+    .mansa-card, .cordsubscribe {
+        width: 100%; /* الكارت ياخد عرض الشاشة */
+        max-width: 350px; /* بس ميزيدش عن حجم معين عشان ميبقاش ضخم */
+        margin: 15px auto;
+    }
+
+    .title {
+        font-size: 1.8em;
+    }
+
+    /* الفوتر */
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    /* منع الـ hover من تكبير الخط بزيادة في الموبايل عشان ميبوظش التصميم */
+    .navigaition a:hover {
+        font-size: 1.1em;
+    }
+}
+
+/* شاشات الموبايل الصغيرة جداً */
+@media (max-width: 480px) {
+    .main h2 {
+        font-size: 1.1em;
+    }
+    .main h2 span {
+        font-size: 1.8em;
+    }
+    .btn {
+        padding: 0.8em 1.5em;
+    }
+}

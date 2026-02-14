@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../vscoood"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "lern"
+	}
+}
